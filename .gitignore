@@ -1,0 +1,8 @@
+# 只上傳作品需要的檔案；參考圖、舊版本、繪圖素材都不上傳
+/*
+!/.gitignore
+!/index.html
+!/art/
+!/notes/
+/notes/*
+!/notes/n*.png
